@@ -1,0 +1,10 @@
+<h1>📘 내 일기 목록</h1>
+<a href="/create/">일기 작성하기</a>
+
+<ul>
+  {% for d in diaries %}
+  <li>
+    <a href="/{{ d.id }}/">{{ d.title }}</a> - {{ d.created_at }}
+  </li>
+  {% endfor %}
+</ul>
